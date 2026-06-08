@@ -1,0 +1,164 @@
+/* ===== FAVORITES PAGE ===== */
+.favorites-page {
+    min-height: 100vh;
+    background: #e8edf2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 20px 100px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    box-sizing: border-box;
+
+}
+
+.favorites-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1a1a2e;
+    margin: 0 0 28px;
+    text-align: center;
+}
+
+/* ===== EMPTY STATE ===== */
+.favorites-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    gap: 6px;
+}
+
+.empty-icon {
+    font-size: 32px;
+    margin: 0 0 4px;
+}
+
+.empty-text {
+    font-size: 15px;
+    font-weight: 600;
+    color: #555;
+    margin: 0;
+    text-align: center;
+}
+
+.empty-sub {
+    font-size: 13px;
+    color: #9aa0a8;
+    margin: 0;
+    text-align: center;
+    max-width: 300px;
+    line-height: 1.5;
+}
+
+/* ===== LIST ===== */
+.favorites-list {
+    width: 100%;
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* ===== WORD CARD ===== */
+.word-card {
+    width: 100%;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 14px 18px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+
+}
+
+.word-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.word-card h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #1a1a2e;
+}
+
+.word-card p {
+    margin: 0;
+    font-size: 13px;
+    color: #666;
+}
+
+.remove-btn {
+    background: none;
+    border: none;
+    color: #bbb;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+}
+
+.remove-btn:hover {
+    color: #e05;
+}
+
+/* ===== DARK MODE ===== */
+.favorites-page.dark {
+    background: #1a1a2e;
+}
+
+.favorites-page.dark .favorites-title {
+    color: #f0f0f0;
+}
+
+.favorites-page.dark .empty-text {
+    color: #aaa;
+}
+
+.favorites-page.dark .empty-sub {
+    color: #6a7080;
+}
+
+.favorites-page.dark .word-card {
+    background: #262640;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.favorites-page.dark .word-card h3 {
+    color: #f0f0f0;
+}
+
+.favorites-page.dark .word-card p {
+    color: #aaa;
+}
+
+/* ===== KIRISH ANIMATSIYASI ===== */
+.favorites-page {
+    min-height: 100dvh;
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.favorites-page.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== WORD CARD ANIMATSIYA ===== */
+.word-card {
+    animation: slideUp 0.3s ease both;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

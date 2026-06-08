@@ -1,0 +1,90 @@
+/* ===== COFFEE PAGE ===== */
+.coffee-page {
+    min-height: 100vh;
+    background: #e8edf2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 20px 100px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    box-sizing: border-box;
+    transition: background 0.3s;
+}
+
+/* ===== CARD ===== */
+.coffee-card {
+    width: 100%;
+    max-width: 480px;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 40px 32px 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+    transition: background 0.3s;
+}
+
+/* ===== ICON ===== */
+.coffee-icon {
+    font-size: 52px;
+    margin-bottom: 16px;
+}
+
+/* ===== TITLE ===== */
+.coffee-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1a1a2e;
+    margin: 0 0 14px;
+    text-align: center;
+}
+
+/* ===== DESC ===== */
+.coffee-desc {
+    font-size: 14px;
+    color: #7a8290;
+    text-align: center;
+    line-height: 1.6;
+    margin: 0 0 24px;
+}
+
+/* ===== CARD NUMBER ===== */
+.coffee-card-number {
+    width: 100%;
+    background: #f0f2f5;
+    border-radius: 14px;
+    padding: 16px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Courier New', monospace;
+    color: #1a1a2e;
+    text-align: center;
+    letter-spacing: 0.05em;
+    box-sizing: border-box;
+}
+
+/* ===== DARK MODE ===== */
+.coffee-page.dark {
+    background: #1a1a2e;
+}
+
+.coffee-page.dark .coffee-card {
+    background: #262640;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.coffee-page.dark .coffee-title {
+    color: #f0f0f0;
+}
+
+.coffee-page.dark .coffee-desc {
+    color: #6a7080;
+}
+
+.coffee-page.dark .coffee-card-number {
+    background: #1e1e35;
+    color: #f0f0f0;
+}

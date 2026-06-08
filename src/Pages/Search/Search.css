@@ -1,0 +1,258 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #e8edf2;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.page {
+    min-height: 100vh;
+    min-height: 100dvh;
+    background: #e8edf2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 90px;
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.page.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.page.dark {
+    background: #1a1a2e;
+}
+
+.search-area {
+    width: 100%;
+    max-width: 520px;
+    padding: 36px 16px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.search-box {
+    width: 100%;
+}
+
+.search-input {
+    width: 100%;
+    height: 50px;
+    padding: 0 20px;
+    border-radius: 18px;
+    border: none;
+    background: #ffffff;
+    font-size: 16px;
+    color: #333;
+    outline: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.search-input::placeholder {
+    color: #b0b8c1;
+}
+
+.page.dark .search-input {
+    background: #262640;
+    color: #f0f0f0;
+    border: 1px solid #3a3a5c;
+}
+
+.page.dark .search-input::placeholder {
+    color: #6a7080;
+}
+
+.not-found {
+    color: #a0a8b0;
+    font-size: 14px;
+    text-align: center;
+    margin: 12px 0;
+}
+
+.page.dark .not-found {
+    color: #6a7080;
+}
+
+.word-card {
+    width: 100%;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 14px 18px;
+    margin-top: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    animation: slideUp 0.3s ease both;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.word-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.word-card h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #1a1a2e;
+}
+
+.word-card p {
+    margin: 0;
+    font-size: 13px;
+    color: #666;
+}
+
+.page.dark .word-card {
+    background: #262640;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.page.dark .word-card h3 {
+    color: #f0f0f0;
+}
+
+.page.dark .word-card p {
+    color: #aaa;
+}
+
+.fav-btn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+    color: #ccc;
+    transition: transform 0.2s;
+}
+
+.fav-btn:active {
+    transform: scale(1.3);
+}
+
+.fav-btn.active {
+    color: #f5a623;
+}
+
+.top-section {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.top-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #555;
+    margin: 0 0 12px 2px;
+}
+
+.page.dark .top-title {
+    color: #aaa;
+}
+
+.top-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.top-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 12px 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    animation: slideUp 0.3s ease both;
+    transition: transform 0.15s;
+}
+
+.top-card:active {
+    transform: scale(0.98);
+}
+
+.page.dark .top-card {
+    background: #262640;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.top-rank {
+    font-size: 13px;
+    font-weight: 800;
+    color: #f5a623;
+    min-width: 28px;
+}
+
+.top-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.top-eng {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+}
+
+.top-uzb {
+    font-size: 12px;
+    color: #888;
+}
+
+.page.dark .top-eng {
+    color: #f0f0f0;
+}
+
+.page.dark .top-uzb {
+    color: #6a7080;
+}
+
+.top-remove-btn {
+    margin-left: auto;
+    background: none;
+    border: none;
+    color: #555;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 4px 6px;
+    border-radius: 8px;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.top-remove-btn:hover {
+    color: #e0294a;
+    background: rgba(224, 41, 74, 0.1);
+}
+
+.page.dark .top-remove-btn {
+    color: #555;
+}
+
+.page.dark .top-remove-btn:hover {
+    color: #e0294a;
+    background: rgba(224, 41, 74, 0.15);
+}
